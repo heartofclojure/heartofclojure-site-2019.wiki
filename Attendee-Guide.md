@@ -16,6 +16,18 @@ If you're traveling from a neighbouring country then we recommend taking the tra
 
 If you are flying in then look for tickets to Brussels Airport (airport code: BRU). Some low cost carriers will fly to Charleroi instead (also known as Brussels South, airport code: CRL). Despite the name this airport is quite a long way from Brussels, and getting to or from the airport involves getting a bus to Brussels, and then a train to Leuven, which will add an hour or two to your travel time, so fly to BRU if possible.
 
+## Things to see and do
+
+### Belgian Beer
+
+Famous the world over, Belgium's beer culture has brought forth an astonishing variety of quality beverages. We are not surprised people want to savour and enjoy these delights. If you do too, then please keep a few things in mind.
+
+Heart of Clojure may be a very relaxed conference, but it is still a professional event, so please enjoy your drinks in moderation. Some of the Belgian beers are stronger than what people coming from abroad are used to. This isn't because Belgian's love to get drunk, instead we tend to enjoy these stronger drinks at a slower pace, savouring perhaps only a glass or two in the course of an evening.
+
+When going out in the evening keep in mind that there's still a next day (either a conference day or Sunday's hack day). Conferences are a lot more fun when you're not tired and hung over, and we'd love to have your inquisitive minds there sharp and fresh from the first talk to the last.
+
+Finally keep in mind that Heart of Clojure and all fringe events are covered by the [Code of Conduct](https://berlincodeofconduct.org/). Please keep an eye out for each other so that everyone can enjoy the conference in safety and peace.
+
 ## Where to go next
 
 There are a lot of cities and towns in Belgium worth visiting, and taking an extra day to enjoy Leuven's historic center is certainly worth it as well. Some suggestions: Brussels, Ghent, Bruges, Antwerp, or go hiking in the green hills of the Ardennes.
