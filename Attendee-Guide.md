@@ -16,6 +16,16 @@ If you're traveling from a neighbouring country then we recommend taking the tra
 
 If you are flying in then look for tickets to Brussels Airport (airport code: BRU). Some low cost carriers will fly to Charleroi instead (also known as Brussels South, airport code: CRL). Despite the name this airport is quite a long way from Brussels, and getting to or from the airport involves getting a bus to Brussels, and then a train to Leuven, which will add an hour or two to your travel time, so fly to BRU if possible.
 
+## Practical stuff
+
+### SIM cards
+
+EU visitors can generally use their existing plan at no extra cost. For others please consult the [prepaid SIM card wiki](https://prepaid-data-sim-card.fandom.com/wiki/Belgium). Buying a prepaid card is generally easy, but you do have to register with your passport or ID card, so you're best off going to a shop that can do that straight away.
+
+### Paying with card
+
+Belgium falls somewhere in the middle when it comes to card-friendliness. Cards are generally accepted in supermarkets and restaurants, but often not in smaller shops and bars. The cards that are accepted vary from place to place, Maestro is most widely accepted, followed by Visa and MasterCard. American Express is generally not accepted.
+
 ## Things to see and do
 
 ### Belgian Beer
