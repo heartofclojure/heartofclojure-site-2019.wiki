@@ -11,19 +11,19 @@ We're putting you up in the Park Inn by Radisson, right next to the train statio
 ## Schedule
 
 * Thursday 1 August
-** people arrive
-** activities in the afternoon (guided city walk)
-** speaker's dinner
-** pre-conference get together at Oude Markt
+  - people arrive 
+  - activities in the afternoon (guided city walk)
+  - speaker's dinner
+  - pre-conference get together at Oude Markt
 * Friday 2 August
-** First conference day at Hal5
-** No fixed evening schedule, but we'll have suggestions
+  - First conference day at Hal5
+  - No fixed evening schedule, but we'll have suggestions
 * Saturday 3 August
-** Second conference day at Hal5
+  - Second conference day at Hal5
 * Sunday 4 August
-** Venue is available for open source hacking
-** Activities (Hapje Tapje)
-** Clean up and go home
+  - Venue is available for open source hacking
+  - Activities (Hapje Tapje)
+  - Clean up and go home
 
 ## Speakers dinner
 
