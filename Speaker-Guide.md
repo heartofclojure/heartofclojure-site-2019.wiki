@@ -1,5 +1,9 @@
 # Logistics
 
+## Getting there
+
+See the [[Attendee Guide]]
+
 ## Hotel
 
 We're putting you up in the Park Inn by Radisson, right next to the train station, and a ten minute walk to the venue.
