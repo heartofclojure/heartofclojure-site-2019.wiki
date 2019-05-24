@@ -1,3 +1,32 @@
+# Logistics
+
+## Hotel
+
+We're putting you up in the Park Inn by Radisson, right next to the train station, and a ten minute walk to the venue.
+
+## Schedule
+
+* Thursday 1 August
+** people arrive
+** activities in the afternoon (guided city walk)
+** speaker's dinner
+** pre-conference get together at Oude Markt
+* Friday 2 August
+** First conference day at Hal5
+** No fixed evening schedule, but we'll have suggestions
+* Saturday 3 August
+** Second conference day at Hal5
+* Sunday 4 August
+** Venue is available for open source hacking
+** Activities (Hapje Tapje)
+** Clean up and go home
+
+## Speakers dinner
+
+We'll have a speaker's dinner Thursday evening, after the city tour which you are all invited to join, and before meeting up with the rest of the attendees for a drink at the "Oude Markt" city square.
+
+# Your talk
+
 ## Slides
 
 The venue will be fairly bright, as it's not possible to properly darken it. Keep that in mind when designing your slides.
