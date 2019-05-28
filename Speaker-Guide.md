@@ -1,5 +1,9 @@
 # Logistics
 
+## Getting Help
+
+For general questions you can email speakers at heartofclojure dot eu. We'll share contact numbers for urgent matters closer to the conference date.
+
 ## Getting there
 
 See the [[Attendee Guide]]
@@ -24,6 +28,10 @@ We're putting you up in the Park Inn by Radisson, right next to the train statio
   - Venue is available for open source hacking
   - Activities (Hapje Tapje)
   - Clean up and go home
+
+We'll be using https://activities.heartofclojure.eu to offer these various activities. You (speakers) as well as attendees can also add your own activities. This can be pretty much anything. Some ideas: board games, morning yoga, work on a specific project during the hack day, sauna, ultimate frisbee, a museum visit, a brewery visit. You get the picture.
+
+Also note that there are limited spots for the guided city tour, this is something we really want to offer our speakers, so sign up for that as soon as you can if that sounds like something you'd enjoy. The guide is a great guy with a sense of humour who knows the city and its history well.
 
 ## Speakers dinner
 
