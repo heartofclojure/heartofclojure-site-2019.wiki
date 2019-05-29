@@ -46,6 +46,8 @@ The venue will be fairly bright, as it's not possible to properly darken it. Kee
 - Use **dark text on light backgrounds**
 - Make sure you have **enough contrast**
 
+The projector we're getting has a maximum resolution of 1920x1200 (16:10 or WUXGA), so prepare your slides for wide screen.
+
 ## Contempt Culture
 
 Avoid being negative about other technologies and communities. This is a common way to appeal to the in-group, but it's not a good look. We will have a broad range of attendees from various backgrounds, and it really sucks to have the thing you use every day be ridiculed on stage.
