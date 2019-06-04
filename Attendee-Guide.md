@@ -16,6 +16,14 @@ If you're traveling from a neighbouring country then we recommend taking the tra
 
 If you are flying in then look for tickets to Brussels Airport (airport code: BRU). Some low cost carriers will fly to Charleroi instead (also known as Brussels South, airport code: CRL). Despite the name this airport is quite a long way from Brussels, and getting to or from the airport involves getting a bus to Brussels, and then a train to Leuven, which will add an hour or two to your travel time, so fly to BRU if possible.
 
+## Schedule & activities
+
+For the talks you can always find the up-to-date schedule at [our ClashFinder](https://clashfinder.com/s/heartofclojure2019/).
+
+Note that there's a big "siesta break" on the second day. This is time to hang out, chill, socialize, but especially to **participate in activities**.
+
+You can find these in the [Activities app](https://activities.heartofclojure.eu). Sign up or host your own! There will also be activities on the fringe days, Thursday and Sunday.
+
 ## Practical stuff
 
 ### SIM cards
