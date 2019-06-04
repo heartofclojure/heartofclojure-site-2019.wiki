@@ -6,6 +6,8 @@ Heart of Clojure takes place at Hal5, which is just a short walk from Leuven tra
 
 The conference takes place on Friday 2 and Saturday 3 August, but there will be fringe activities happening from Thursday afternoon up to Sunday, so we recommend arriving well in time, and sticking around a bit afterwards. Why not bring a partner and combine it with an extended city trip?
 
+[Omio](https://www.omio.com/) offers a convenient way to search for connections across different modes of transport.
+
 ### By train
 
 If you're traveling from a neighbouring country then we recommend taking the train, it's comfortable, environmentally friendly, and you can get some work done while the scenery rolls past. Leuven is only a few hours away from London, Amsterdam, or Paris.
@@ -18,9 +20,9 @@ If you are flying in then look for tickets to Brussels Airport (airport code: BR
 
 ## Schedule & activities
 
-For the talks you can always find the up-to-date schedule at [our ClashFinder](https://clashfinder.com/s/heartofclojure2019/).
+For the talks you can always find the up-to-date schedule at [our ClashFinder](https://clashfinder.com/s/heartofclojure2019/). This is still subject to change.
 
-Note that there's a big "siesta break" on the second day. This is time to hang out, chill, socialize, but especially to **participate in activities**.
+What won't change is the big "siesta break" on the second day. This is time to hang out, chill, socialize, but especially to **participate in activities**.
 
 You can find these in the [Activities app](https://activities.heartofclojure.eu). Sign up or host your own! There will also be activities on the fringe days, Thursday and Sunday.
 
