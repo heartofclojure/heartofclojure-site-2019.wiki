@@ -1,5 +1,7 @@
 So you got your Heart of Clojure ticket, congrats! Now it's time to start preparing for your trip. We've gathered some info to help you make the most of your trip. This is a living document, so make sure to check back before the event.
 
+**This is a living document. If you know the area or you have something to add that's relevant for people traveling to Belgium then don't hesitate to edit this page.**
+
 ## Getting there
 
 Heart of Clojure takes place at Hal5, which is just a short walk from Leuven train station, which is in turn a short train ride from Brussels airport.
