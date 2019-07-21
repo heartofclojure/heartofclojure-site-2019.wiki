@@ -12,9 +12,9 @@ If you have urgent questions, contact volunteer@heartofclojure.eu or call Aleksa
 
 ## Your shifts and taks
 
-- You will be assigned to particular shift a week before the event at the latest. If for some reason you have not received an email concerning your shift schedule by August, 25, 2019, please contact Aleksandra at volunteer@heartofclojure.eu.
+- You will be assigned to particular shift a week before the event at the latest. If for some reason you have not received an email concerning your shift schedule by July, 25, 2019, please contact Aleksandra at volunteer@heartofclojure.eu.
 - Please show up about 15 minutes before your shift starts and make sure you have your volunteer shirt on (we will give it to you before your first shift).
-- In case of any problem related to your tasks or shift schedule **before August 31, 2019**, contact volunteer@heartofclojure.eu and **from August 31, 2019 on**, write an SMS to Aleksandra (0476301056).
+- In case of any problem related to your tasks or shift schedule **before July 31, 2019**, contact volunteer@heartofclojure.eu and **from July 31, 2019 on**, write an SMS to Aleksandra (0476301056).
 - It is very important that people who are on their shift are distinct from those who are on their time off, so make sure to take off your volunteer t-shirt after the shift. Otherwise, the attendees will approach you with questions and the staff will try to assign tasks to you.
 
 ## General points to remember
