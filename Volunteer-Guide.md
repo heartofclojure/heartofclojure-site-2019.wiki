@@ -16,6 +16,7 @@ If you have urgent questions, contact volunteer@heartofclojure.eu or call Aleksa
 - Please show up about 15 minutes before your shift starts and make sure you have your volunteer shirt on (we will give it to you before your first shift).
 - In case of any problem related to your tasks or shift schedule **before July 31, 2019**, contact volunteer@heartofclojure.eu and **from July 31, 2019 on**, write an SMS to Aleksandra (0476301056).
 - It is very important that people who are on their shift are distinct from those who are on their time off, so make sure to take off your volunteer t-shirt after the shift. Otherwise, the attendees will approach you with questions and the staff will try to assign tasks to you.
+- About Delta Force: during a Delta Force shift you are a stand by support who helps with whatever tasks come up unexpectedly. Be prepared! :)
 
 ## General points to remember
 
