@@ -1,6 +1,6 @@
 Thank you for becoming a volunteer at Heart of Clojure! Below you will find information which we thought is relevant to you. However, if there is anything missing, **do not hesitate to edit this page**.  
 
-We put together a [reference sheet](https://heartofclojure.eu/reference_sheet.pdf) with contact numbers. Save it to your phone so you always have it handy.
+We put together a [reference sheet](https://heartofclojure.eu/reference_guide.pdf) with contact numbers. Save it to your phone so you always have it handy.
 
 ## Before the event
 
