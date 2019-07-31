@@ -22,11 +22,11 @@ If you are flying in then look for tickets to Brussels Airport (airport code: BR
 
 ## Schedule & activities
 
-For the talks you can always find the up-to-date schedule at [our ClashFinder](https://clashfinder.com/s/heartofclojure2019/). This is still subject to change.
+For talks & activities refer to the [**official guide**](https://heartofclojure.eu/guide).
 
-What won't change is the big "siesta break" on the second day. This is time to hang out, chill, socialize, but especially to **participate in activities**.
+There will be a big "siesta break" on the second day. This is time to hang out, chill, socialize, but especially to **participate in activities**.
 
-You can find these in the [Activities app](https://activities.heartofclojure.eu). Sign up or host your own! There will also be activities on the fringe days, Thursday and Sunday.
+You can sign up for these in the [Activities app](https://activities.heartofclojure.eu). Sign up or host your own! There will also be activities on the fringe days, Thursday and Sunday.
 
 ## Practical stuff
 
